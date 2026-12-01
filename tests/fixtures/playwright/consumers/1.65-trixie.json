@@ -1,0 +1,6 @@
+{
+  "application_image": "ghcr.io/xormania/uxor-dev@sha256:64f1b5331de0cd52f958f4f233c4eaf7a0626f68e80fc48273d884de224fdc92",
+  "commit": "0131b6dcb9831738f28bec17163138d195b825e0",
+  "playwright_version": "1.65.1",
+  "repository": "https://github.com/xormania/uxor.git"
+}
