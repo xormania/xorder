@@ -1,0 +1,18 @@
+{
+  "abi": "linux-amd64-trixie",
+  "build_args": {
+    "NODE_IMAGE": "docker.io/library/node:22-trixie-slim@sha256:be1e2a3dc2c4fd68cdfadad2a696a280e0d2749098bee509230174d72fb768c6"
+  },
+  "dockerfile": "images/components/playwright-1-65-payload/Dockerfile",
+  "id": "playwright-1-65-payload",
+  "platforms": [
+    "linux/amd64"
+  ],
+  "purpose": "Locked Playwright npm closure and all three engine payloads for 1.65-trixie.",
+  "schema_version": 1,
+  "verify": [
+    "node",
+    "-e",
+    "const fs=require('fs'),p=require('/opt/playwright/node_modules/playwright'); for (const e of ['chromium','firefox','webkit']) fs.accessSync(p[e].executablePath(),fs.constants.X_OK); console.log('all three Playwright engine payloads present')"
+  ]
+}

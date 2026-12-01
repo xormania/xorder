@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "playwright": "1.65.1"
+  },
+  "name": "xorder-playwright-browser",
+  "private": true,
+  "version": "1.0.0"
+}

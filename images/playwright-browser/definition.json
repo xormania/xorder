@@ -32,6 +32,9 @@
         "digest": "sha256:be1e2a3dc2c4fd68cdfadad2a696a280e0d2749098bee509230174d72fb768c6",
         "tag": "docker.io/library/node:22-trixie-slim"
       },
+      "build_components": {
+        "PLAYWRIGHT_IMAGE": "playwright-1-58-payload"
+      },
       "changes": [
         "Retain the locked Playwright npm closure and all three engine payloads as one independently reusable component.",
         "Assemble browser runtime packages and RGB font configuration separately; preserve all-engine launch and screenshot parity verification."
@@ -43,10 +46,27 @@
       ],
       "playwright_version": "1.58.2",
       "revision": "1.0.8",
-      "runtime_line": "1.58",
+      "runtime_line": "1.58"
+    },
+    "1.65-trixie": {
+      "base": {
+        "digest": "sha256:be1e2a3dc2c4fd68cdfadad2a696a280e0d2749098bee509230174d72fb768c6",
+        "tag": "docker.io/library/node:22-trixie-slim"
+      },
       "build_components": {
-        "PLAYWRIGHT_IMAGE": "playwright-1-58-payload"
-      }
+        "PLAYWRIGHT_IMAGE": "playwright-1-65-payload"
+      },
+      "changes": [
+        "Match the consumer's Playwright 1.65.1 pin; retain RGB rendering and verify committed screenshot parity."
+      ],
+      "migration": "Select the verified digest matching the consuming lock after publication and catalog acceptance. Existing exact releases remain available.",
+      "os": "debian-trixie",
+      "platforms": [
+        "linux/amd64"
+      ],
+      "playwright_version": "1.65.1",
+      "revision": "1.0.0",
+      "runtime_line": "1.65"
     }
   },
   "purpose": "Version-matched Chromium, Firefox and WebKit browser server without PHP or development build tools.",
