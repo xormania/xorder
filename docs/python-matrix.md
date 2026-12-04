@@ -13,11 +13,9 @@ All three named interpreters are installed by the parent's pinned uv under
 default `python` and `python3` commands and pip installation remain intact;
 parent refreshes do not silently change the matrix's explicitly selected patches.
 
-The definition remains unavailable until publication produces an accepted
-release record. Choose its verified digest from the [catalog](../catalog.json)
-once available; do not guess a tag from the line name. This is a general
-compatibility environment, with no xordination broker, vendor CLI, or account
-state installed.
+Use the exact digest on the [verified release page](images/python-matrix-trixie.md)
+or in the [catalog](../catalog.json). This general compatibility environment
+does not include an xordination broker, vendor CLI, or account state.
 
 Python 3.10 reached [upstream end of life on October 1, 2026](https://peps.python.org/pep-0619/#3-10-lifespan).
 It is included for compatibility testing. An image release group's support

@@ -133,8 +133,8 @@ published tag.
 ## Python and Rust
 
 For preinstalled Python 3.10/3.12/3.14 compatibility lanes and real tmux checks,
-see the opt-in [Python matrix](python-matrix.md). Its definition remains
-unavailable until publication and release acceptance produce a verified digest.
+see the opt-in [Python matrix](python-matrix.md). Get the exact digest from the
+[verified release page](images/python-matrix-trixie.md).
 
 ```sh
 # python-dev; use uv.lock from the project
